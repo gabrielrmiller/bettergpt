@@ -1,5 +1,5 @@
-/** Twitch login to embed. Matches the public channel at twitch.tv/gabrielrmiller. */
-export const TWITCH_CHANNEL = 'gabrielrmiller'
+/** Twitch login to embed. Matches the public channel at twitch.tv/boarcubed. */
+export const TWITCH_CHANNEL = 'boarcubed'
 
 /**
  * Exact start of the sitting, as an ISO-8601 timestamp with offset.
