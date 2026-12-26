@@ -356,6 +356,13 @@ button:focus-visible {
   color: #c084fc;
 }
 
+.nav-item.nav-tone-hotdogs,
+.nav-item.nav-tone-hotdogs:hover,
+.nav-item.nav-tone-hotdogs .nav-label,
+.nav-item.nav-tone-hotdogs .nav-icon {
+  color: #f0b429;
+}
+
 .nav-icon {
   width: 18px;
   height: 18px;

@@ -56,6 +56,13 @@ const PROJECTS = [
     icon: 'person',
     tone: 'pavi',
   },
+  {
+    label: '24 Hot Dogs',
+    description: 'Countdown and live stream for the 24 hot dog sitting',
+    href: '/hotdogs',
+    icon: 'hotdog',
+    tone: 'hotdogs',
+  },
 ] as const
 
 function Icon({ name }: { name: string }) {
@@ -101,6 +108,13 @@ function iconPath(name: string): ReactNode {
         <>
           <circle cx="12" cy="8" r="3.5" />
           <path d="M5 19.5a7 7 0 0 1 14 0" />
+        </>
+      )
+    case 'hotdog':
+      return (
+        <>
+          <path d="M4 14c0-3.5 3.6-6.5 8-6.5s8 3 8 6.5-3.6 5.5-8 5.5-8-2-8-5.5z" />
+          <path d="M7 13.5c1.4-1.4 3.4-2.2 5-2.2s3.6.8 5 2.2" />
         </>
       )
     default:
