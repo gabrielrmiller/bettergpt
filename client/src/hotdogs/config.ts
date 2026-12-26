@@ -8,5 +8,3 @@ export const TWITCH_CHANNEL = 'boarcubed'
  * Leave empty until the start is locked in. A `?start=` query value overrides this.
  */
 export const START_AT = ''
-
-export const HOT_DOG_COUNT = 24

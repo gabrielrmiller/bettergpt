@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { HOT_DOG_COUNT, START_AT, TWITCH_CHANNEL } from './config'
+import { START_AT, TWITCH_CHANNEL } from './config'
 import { pad, readStartFromLocation, splitDuration } from './time'
 
 function useNow(intervalMs: number) {
@@ -26,30 +26,27 @@ export default function App() {
   return (
     <div className="page">
       <p>
-        She said I could not eat {HOT_DOG_COUNT} hot dogs in one sitting. I said I could.
-        This page has the timer and the Twitch stream.
+        My sister said I couldn't eat 24 hot dogs in a single sitting. I think I can. $20 is on the line. I will not lose. Watch here:
       </p>
 
-      <div className="row">
-        <div className="timer">
-          {start && parts ? (
-            <p>
-              {parts.started ? 'Elapsed' : 'Starts in'}: {parts.days}d {pad(parts.hours)}:
-              {pad(parts.minutes)}:{pad(parts.seconds)}
-            </p>
-          ) : (
-            <p>Start time not set.</p>
-          )}
-        </div>
-
-        <iframe
-          className="stream"
-          src={playerSrc}
-          title={`${TWITCH_CHANNEL} live stream`}
-          allow="autoplay; fullscreen"
-          allowFullScreen
-        />
+      <div className="timer">
+        {start && parts ? (
+          <p>
+            {parts.started ? 'Elapsed' : 'Starts in'}: {parts.days}d {pad(parts.hours)}:
+            {pad(parts.minutes)}:{pad(parts.seconds)}
+          </p>
+        ) : (
+          <p>Start time not set.</p>
+        )}
       </div>
+
+      <iframe
+        className="stream"
+        src={playerSrc}
+        title={`${TWITCH_CHANNEL} live stream`}
+        allow="autoplay; fullscreen"
+        allowFullScreen
+      />
     </div>
   )
 }

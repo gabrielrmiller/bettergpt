@@ -8,33 +8,29 @@ body,
 }
 
 body {
-  margin: 16px;
   font-family: sans-serif;
 }
 
-.row {
+.page {
+  min-height: 100vh;
   display: flex;
-  gap: 16px;
-  align-items: flex-start;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
 }
 
-.timer {
-  flex: 0 0 220px;
+.page > p,
+.timer p {
+  margin: 0;
+  max-width: 92vw;
 }
 
 .stream {
-  flex: 1 1 auto;
-  width: 100%;
-  min-height: 360px;
+  width: 92vw;
+  height: 78vh;
   border: 0;
-}
-
-@media (max-width: 700px) {
-  .row {
-    flex-direction: column;
-  }
-
-  .timer {
-    flex-basis: auto;
-  }
 }
