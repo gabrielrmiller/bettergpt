@@ -32,16 +32,3 @@ export function splitDuration(ms: number): CountdownParts {
 export function pad(value: number): string {
   return String(value).padStart(2, '0')
 }
-
-export function formatStart(date: Date): string {
-  return new Intl.DateTimeFormat(undefined, {
-    weekday: 'long',
-    month: 'long',
-    day: 'numeric',
-    year: 'numeric',
-    hour: 'numeric',
-    minute: '2-digit',
-    second: '2-digit',
-    timeZoneName: 'short',
-  }).format(date)
-}
