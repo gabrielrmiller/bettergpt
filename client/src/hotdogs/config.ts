@@ -3,8 +3,7 @@ export const TWITCH_CHANNEL = 'boarcubed'
 
 /**
  * Exact start of the sitting, as an ISO-8601 timestamp with offset.
- * Example: '2026-12-27T19:00:00-05:00'
- *
- * Leave empty until the start is locked in. A `?start=` query value overrides this.
+ * Wednesday, January 6, 2027 at 6:00pm America/Toronto.
+ * A `?start=` query value overrides this.
  */
-export const START_AT = ''
+export const START_AT = '2027-01-06T18:00:00-05:00'
